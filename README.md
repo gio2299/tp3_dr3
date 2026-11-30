@@ -50,7 +50,7 @@ agente-viagem/
 ## Como executar
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/gio2299/tp3_dr3.git
 cd agente-viagem
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
